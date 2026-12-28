@@ -1,0 +1,17 @@
+{
+ "name": "semib_s3vm",
+ "group": "SEMISL_B",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "above the supervised-only reference",
+ "metric": "test top-1 (36 classes, R18 features)",
+ "value": 0.7174,
+ "chance": 0.6916,
+ "first10_loss": 0.59308,
+ "last10_loss": 0.04866,
+ "gpu_h": 0.001,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:33",
+ "notes": "S3VM, gradient form (Chapelle & Zien 2005): linear one-vs-rest SVM, squared hinge on labelled crops + 0.1 x exp(-3 f(x)^2) on unlabelled crops + class-balance penalty, Adam (2000 steps); 2671 labelled / 24045 unlabelled crops; seed 777"
+}
